@@ -14,7 +14,7 @@ Basic syntax:
 
 Usage & Features
 - not messy syntax
-- no need to attach complicated messy gear set to existing classes; the only requirement on classes is polymorphism,  
+- no need to attach complicated messy gears to existing classes; the only requirement on classes is polymorphism,  
 - The number of arguments: Arbitrary number of arguments are supported
 - Supported virtual argument types are: (const) T [*|&|&&]
 - you cane use non-virtual arguments interleaved
