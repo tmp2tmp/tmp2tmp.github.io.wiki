@@ -1,4 +1,15 @@
+aaaa
+---
+
+multi-method also includes meta programming facilities  
+two implemtations of multi-method
+- calling with ordinal polymorphic arguments
+- calling with wrapper classes
+
+
+
 muti-function or multi-method concept
+
 
 terms:
 - multi-function or multi-method
@@ -7,6 +18,9 @@ terms:
 
 Basic syntax:
 - declaring the function type
+```c++
+using type = int(int, const Base*, const AnotherBase&);
+```
 - defining the domains of the parameters
 - specifying the set of function specializations
 - calling the multi_func
@@ -22,3 +36,5 @@ Usage & Features
 - Virtual and multiple inheritance are supported
 - Covariance is supported
 
+requirements
+- gcc 5.4.0, clang 3.8.1
