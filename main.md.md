@@ -9,14 +9,20 @@ terms:
 - static argument
 
 
+Basic syntax:
+- declaring the function type
+- defining the domains of the parameters
+- specifying the set of function specializations
+- calling the multi_func
+- a virtual_func is virtual  //can switch the set of functions at runtime
+
+
 Usage & Features
-- not messy syntax
 - basic format
 - The number of arguments: Arbitrary number of arguments are supported
-- The return value
 - Supported virtual argument types are: (const) T [*|&|&&]
 - you cane use non-virtual arguments interleaved
-- Covariance is supported
 - Virtual and multiple inheritance are supported
+- not messy syntax
+- Covariance is supported
 
-ssssssssss
